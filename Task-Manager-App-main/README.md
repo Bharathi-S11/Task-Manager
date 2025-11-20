@@ -20,15 +20,6 @@ Welcome to the **Task Manager App** – a full-stack project built with **Expres
 
 ## ⚙️ Getting Started
 
-### 🔧 Clone the Repository
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/kshanxs/Task-Manager-App.git
-   ```
-
----
-
 ### 🔧 Backend Setup (Express.js)
 
 1. Navigate to the backend folder:
